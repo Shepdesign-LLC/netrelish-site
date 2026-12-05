@@ -7,6 +7,7 @@ export const latestTag = "v0.6.0";
 
 /** feat and fix commits on main since that tag. */
 export const unreleased: string[] = [
+  "Autofix WebView allows unencrypted connections",
   "Hold the window still by default; only the empty title stretches let it move",
   "A tab can be dragged again — the window holds still over the tabs",
   "The welcome sheet, three cards and then the address field"
