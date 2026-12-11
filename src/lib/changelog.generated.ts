@@ -3,17 +3,50 @@
 import type { Release } from './roadmap';
 
 /** The newest tag the app repo has. */
-export const latestTag = "v0.6.0";
+export const latestTag = "v0.7.0";
 
 /** feat and fix commits on main since that tag. */
 export const unreleased: string[] = [
-  "Hold the window still by default; only the empty title stretches let it move",
-  "A tab can be dragged again — the window holds still over the tabs",
-  "The welcome sheet, three cards and then the address field"
+  "Authenticate and pin signing origin",
+  "Authenticate and pin signing origin"
 ];
 
 /** One entry per published preview, newest first. */
 export const released: Release[] = [
+  {
+    "label": "0.7.0",
+    "when": "December 2026",
+    "title": "Preview 0.7.0",
+    "intro": [
+      "The sixth preview of the native NetRelish for Mac. Same as 0.6.0, plus a welcome the first time you open it, Unseal, notes in a jar, canning a jar, and dragging tabs fixed. It's the direct-download build, signed with our Developer ID and notarized by Apple. It needs macOS 27"
+    ],
+    "added": [
+      "A welcome, the first time you open NetRelish: Three cards: A jar is a project, Idle tabs sink into Brine and Seal a page to keep it. Next and Back move between them, Start on the last one closes them and puts you in the address field, and Esc closes them from any card",
+      "If you're updating from 0.6.0, you'll see them once too, over your jars and tabs",
+      "Help › Welcome to NetRelish shows them again, from the first card",
+      "Unseal: Right-click a sealed page on its jar's board, or its row in Sealed, and choose Unseal…. Or open its saved copy and choose Bench › Unseal…. NetRelish asks first",
+      "The page goes to Brine: Its row says Unsealed and when. Restore opens the live page in the jar it came from",
+      "It no longer counts as proof: Export Proof says This page was unsealed, so it no longer counts as proof, and the Panel shows no Proof section for it",
+      "Seal it again and that's a new seal, dated the day you seal it",
+      "Unseal can't be undone",
+      "Notes in a jar, in markdown",
+      "New Note on a jar's board, or Bench › New Note… (⌥⌘N), writes a note kept in that jar",
+      "To put a note on a sealed page, right-click it on the board or in Sealed and choose Add Note…, or use Add Note… in the Panel's Notes section. With its saved copy open, the Bench item reads Add Note to This Page…",
+      "The editor has Write and Preview: ⌘Return saves and Esc cancels. The first line names the note",
+      "⌘K finds your notes, and so does Search Your Pantry in Shortcuts. Choosing one opens it in the editor",
+      "A note on a sealed page stays outside its seal: The page, its saved copy and its proof don't change",
+      "Right-click a note for Edit Note… and Delete Note…, and Open Page when it's on a page. Delete asks first and is for good: notes never go to Brine",
+      "Can This Jar: Right-click a jar on the Shelf and choose Can This Jar…. It's also in the Jars menu and under Do something in the jar's Panel. It needs at least one sealed page",
+      "NetRelish asks first, then your Mac asks for Touch ID or your password",
+      "NetRelish signs a record of every page sealed in the jar and locks the jar for good. Its open tabs go to Brine, pinned ones too. After that, no tab can be moved into it or out of it, and its pages can't be unsealed or sealed again. A new tab or a link meant for it opens in your first jar that isn't canned, and NetRelish says so",
+      "You can still open its board and every saved copy, compare seals, Export Proof, add notes, and rename or recolor the jar",
+      "NetRelish checks every canned jar each time it opens and whenever you look at the jar's board or Panel. The board says Unchanged since it was canned, or This jar’s seal is broken: and the first thing that changed, went missing or was added. The Panel lists them all",
+      "Canning is free, and it can't be undone",
+      "Sealed pages have a right-click menu: Open Live Page, Add Note… and Unseal…, on the board and in Sealed",
+      "Dragging a tab works: Drop it on another tab to put it there, or on a jar on the Shelf to move it in. In 0.6.0 the window moved instead and the tab dropped back where it was",
+      "The window moves from the empty parts of the top strip: beside the window's buttons, between the NetRelish mark and the first tab, and right of +. Dragging a tab, the NetRelish mark or + no longer moves it"
+    ]
+  },
   {
     "label": "0.6.0",
     "when": "November 2026",
