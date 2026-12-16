@@ -7,6 +7,7 @@ export const latestTag = "v0.7.0";
 
 /** feat and fix commits on main since that tag. */
 export const unreleased: string[] = [
+  "Verify signed page metadata before evidence export",
   "Authenticate and pin signing origin",
   "Authenticate and pin signing origin"
 ];
