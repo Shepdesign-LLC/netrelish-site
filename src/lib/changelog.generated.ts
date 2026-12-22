@@ -7,6 +7,7 @@ export const latestTag = "v0.7.0";
 
 /** feat and fix commits on main since that tag. */
 export const unreleased: string[] = [
+  "Count Keychain pins in store writes, name a Pantry-wide lock, keep the check off the main thread",
   "Discover trusted jar identities independently of SQLite",
   "Verify signed page metadata before evidence export",
   "Authenticate and pin signing origin",
